@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Runtime artifacts
+runs/
+screenshots/
+dry-run-screenshot.png
+*.log
+.gstack/
+
+# Assignment brief (not part of the deliverable)
+Assignment 04 - Website Automation Agent.md
